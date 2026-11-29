@@ -42,4 +42,4 @@ To integrate the called mutation profiles with single-cell transcriptomic states
 
 To integrate the called mutation profiles with single-cell transcriptomic states and generate downstream visualizations, you can download the pre-processed Seurat object of the CMK cell line from the **[CMK Demo Data folder](https://ucla.box.com/s/xlnmqjm2f1zke7s0mamrt3zwt1j436nl)**.
 
-For the complete downstream analysis and plotting workflow, please refer to our R Markdown script: **[`CMK_GATA1_mutation_illustration.Rmd`](./CMK_GATA1_mutation_illustration.Rmd)**.
+For the complete step-by-step code, intermediate outputs, and rendered visualization results, please view **[`CMK_GATA1_mutation_illustration.md`](./CMK_GATA1_mutation_illustration.md)** (raw R Markdown script: **[`CMK_GATA1_mutation_illustration.Rmd`](./CMK_GATA1_mutation_illustration.Rmd)**).
