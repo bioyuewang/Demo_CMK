@@ -36,10 +36,6 @@ For detailed usage instructions for the variant-calling pipeline, please refer t
 
 ## 3. Results Integration and Visualization
 
-To integrate the called mutation profiles with single-cell transcriptomic states and generate downstream visualizations, you can directly download the pre-processed Seurat object of the CMK cell line from the **[CMK Demo Data folder](https://ucla.box.com/s/xlnmqjm2f1zke7s0mamrt3zwt1j436nl)**.
-
-## 3. Results Integration and Visualization
-
 To integrate the called mutation profiles with single-cell transcriptomic states and generate downstream visualizations, you can download the pre-processed Seurat object of the CMK cell line from the **[CMK Demo Data folder](https://ucla.box.com/s/xlnmqjm2f1zke7s0mamrt3zwt1j436nl)**.
 
 For the complete step-by-step code, intermediate outputs, and rendered visualization results, please view **[`CMK_GATA1_mutation_illustration.md`](./CMK_GATA1_mutation_illustration.md)** (raw R Markdown script: **[`CMK_GATA1_mutation_illustration.Rmd`](./CMK_GATA1_mutation_illustration.Rmd)**).
