@@ -26,7 +26,8 @@ Before running the automated variant-calling script, we recommend visually inspe
 * **Genomic Coordinates:** Using the [GeneBe HGVS conversion tool](https://genebe.net/tools/hgvs), this transcript variant converts to **`chrX:48791114 AGT>C`** (GRCh38).
 * **IGV Representation:** In the aligned reads, this complex indel appears as a **2-bp deletion at `chrX:48791112`** accompanied by a **point mutation at `chrX:48791116`**, as shown below:
 
-*(Insert IGV screenshot here)*
+<img width="1318" height="669" alt="mutation_insepection_3" src="https://github.com/user-attachments/assets/c0aeb618-a4a0-4872-b84f-a7b36f9efb47" />
+
 
 ### Running Variant Calling
 For detailed usage instructions for the variant-calling pipeline, please refer to **[XXXXX]**. The resulting *GATA1* mutation tracking output for the CMK dataset is provided in `variants.table.out`.
