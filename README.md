@@ -11,7 +11,7 @@ To protect patient privacy, we use single-cell sequencing data from the **CMK ce
 
 ## 1. UMI Extraction and 2-Pass STAR Alignment
 
-Please refer to **[XXXX]** for the detailed UMI extraction and alignment script. 
+Please refer to MLDS-evolution/1_Variants_calling_at_single_cell_level for the detailed UMI extraction and alignment script. 
 
 Upon completing the alignment, you will obtain the indexed alignment file (`CMK.2passAligned.out.sorted.bam`). If you wish to skip the alignment step, you can download this pre-computed BAM file directly from the **[CMK Demo Data folder](https://ucla.box.com/s/xlnmqjm2f1zke7s0mamrt3zwt1j436nl)**.
 
