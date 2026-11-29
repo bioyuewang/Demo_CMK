@@ -20,7 +20,7 @@ Upon completing the alignment, you will obtain the indexed alignment file (`CMK.
 ## 2. Variant Calling
 
 ### Inspecting the Target Mutation in IGV
-Before running the automated variant-calling script, we recommend visually inspecting the target mutation site in the **Integrative Genomics Viewer (IGV)** to verify its exact alignment representation:
+Before running the **run_pysam_varcall_umi_bc.py **, we recommend visually inspecting the target mutation site in the **Integrative Genomics Viewer (IGV)** to verify its exact alignment representation:
 
 * **Target Mutation:** The CMK cell line harbors a known *GATA1* mutation: **`GATA1:c.5_7delinsC`** (Kunishima et al., *Br J Haematol*, 2003; PMID: [12580977](https://pubmed.ncbi.nlm.nih.gov/12580977/)).
 * **Genomic Coordinates:** Using the [GeneBe HGVS conversion tool](https://genebe.net/tools/hgvs), this transcript variant converts to **`chrX:48791114 AGT>C`** (GRCh38).
