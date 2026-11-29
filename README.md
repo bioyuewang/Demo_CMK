@@ -30,7 +30,7 @@ Before running the **run_pysam_varcall_umi_bc.py**, we recommend visually inspec
 
 
 ### Running Variant Calling
-For detailed usage instructions for the variant-calling pipeline, please refer to **[XXXXX]**. The resulting *GATA1* mutation tracking output for the CMK dataset is provided in `variants.table.out`.
+For detailed usage instructions for the variant-calling pipeline, please refer to **MLDS-evolution/1_Variants_calling_at_single_cell_level**. The resulting *GATA1* mutation tracking output for the CMK dataset is provided in `variants.table.out`.
 
 ---
 
