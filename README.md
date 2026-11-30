@@ -11,7 +11,7 @@ To protect patient privacy, we use single-cell sequencing data from the **CMK ce
 
 ## 1. UMI Extraction and 2-Pass STAR Alignment
 
-Please refer .
+Please refer **CMK_UMI_tool_whitelist.slurm** and **CMK_STAR_two_pass.slurm**.
 
 Upon completing the alignment, you will obtain the indexed alignment file (`CMK.2passAligned.out.sorted.bam`). If you wish to skip the alignment step, you can download this pre-computed BAM file directly from the **[CMK Demo Data folder](https://ucla.box.com/s/xlnmqjm2f1zke7s0mamrt3zwt1j436nl)**.
 
